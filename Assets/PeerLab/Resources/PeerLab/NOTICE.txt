@@ -1,0 +1,15 @@
+Noto Sans CJK KR Regular
+Copyright 2014-2021 Adobe (http://www.adobe.com/).
+
+This font is distributed under the SIL Open Font License, Version 1.1.
+See the accompanying OFL.txt for the complete license.
+
+Official source:
+https://github.com/notofonts/noto-cjk/tree/main/Sans/OTF/Korean
+Downloaded file:
+https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf
+Download date: 2026-10-14
+SHA-256: 6bcb2a0703aa137e874fc2dffa85f6c21ba9a67fa329e81b8c801663af7e992a
+
+The font file is unmodified. It is embedded as a dynamic Unity Font with
+font data included, so the study does not depend on a system-installed font.

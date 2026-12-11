@@ -1,0 +1,13 @@
+/Library/
+/Temp/
+/obj/
+/Builds/
+/Logs/
+/UserSettings/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+__pycache__/
+/Assets/PeerLab/Resources/PeerLab/NotoSansCJKkr-Regular.otf

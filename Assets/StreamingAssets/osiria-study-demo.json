@@ -1,0 +1,258 @@
+{
+  "homeId": "HOME",
+  "homeLabel": "왕가네",
+  "shops": [
+    {
+      "id": "HOME",
+      "candidate": false,
+      "values": {
+        "ticket": 16789,
+        "orders": 46
+      },
+      "profit": 180031
+    },
+    {
+      "id": "S01",
+      "candidate": false,
+      "values": {
+        "ticket": 18886,
+        "orders": 51
+      },
+      "profit": 182993
+    },
+    {
+      "id": "S02",
+      "candidate": false,
+      "values": {
+        "ticket": 19052,
+        "orders": 65
+      },
+      "profit": 294683
+    },
+    {
+      "id": "S03",
+      "candidate": false,
+      "values": {
+        "ticket": 16127,
+        "orders": 38
+      },
+      "profit": 74762
+    },
+    {
+      "id": "S04",
+      "candidate": false,
+      "values": {
+        "ticket": 14981,
+        "orders": 75
+      },
+      "profit": 297039
+    },
+    {
+      "id": "S05",
+      "candidate": false,
+      "values": {
+        "ticket": 14656,
+        "orders": 45
+      },
+      "profit": 70250
+    },
+    {
+      "id": "S06",
+      "candidate": false,
+      "values": {
+        "ticket": 15228,
+        "orders": 47
+      },
+      "profit": 145166
+    },
+    {
+      "id": "S07",
+      "candidate": false,
+      "values": {
+        "ticket": 17376,
+        "orders": 47
+      },
+      "profit": 82073
+    },
+    {
+      "id": "S08",
+      "candidate": false,
+      "values": {
+        "ticket": 18930,
+        "orders": 36
+      },
+      "profit": 106879
+    },
+    {
+      "id": "S09",
+      "candidate": false,
+      "values": {
+        "ticket": 18159,
+        "orders": 61
+      },
+      "profit": 326734
+    },
+    {
+      "id": "S10",
+      "candidate": false,
+      "values": {
+        "ticket": 14676,
+        "orders": 46
+      },
+      "profit": 140004
+    },
+    {
+      "id": "S11",
+      "candidate": false,
+      "values": {
+        "ticket": 15842,
+        "orders": 55
+      },
+      "profit": 223276
+    },
+    {
+      "id": "S12",
+      "candidate": false,
+      "values": {
+        "ticket": 14635,
+        "orders": 44
+      },
+      "profit": 79078
+    },
+    {
+      "id": "S13",
+      "candidate": false,
+      "values": {
+        "ticket": 17877,
+        "orders": 51
+      },
+      "profit": 191832
+    },
+    {
+      "id": "S14",
+      "candidate": false,
+      "values": {
+        "ticket": 15650,
+        "orders": 51
+      },
+      "profit": 140233
+    },
+    {
+      "id": "S15",
+      "candidate": false,
+      "values": {
+        "ticket": 18953,
+        "orders": 44
+      },
+      "profit": 159322
+    },
+    {
+      "id": "S16",
+      "candidate": false,
+      "values": {
+        "ticket": 16334,
+        "orders": 70
+      },
+      "profit": 282314
+    },
+    {
+      "id": "S17",
+      "candidate": false,
+      "values": {
+        "ticket": 18705,
+        "orders": 46
+      },
+      "profit": 217867
+    },
+    {
+      "id": "S18",
+      "candidate": false,
+      "values": {
+        "ticket": 14483,
+        "orders": 56
+      },
+      "profit": 198761
+    },
+    {
+      "id": "S19",
+      "candidate": false,
+      "values": {
+        "ticket": 19015,
+        "orders": 32
+      },
+      "profit": 102087
+    },
+    {
+      "id": "S20",
+      "candidate": false,
+      "values": {
+        "ticket": 16142,
+        "orders": 52
+      },
+      "profit": 156077
+    },
+    {
+      "id": "S21",
+      "candidate": false,
+      "values": {
+        "ticket": 15737,
+        "orders": 54
+      },
+      "profit": 254800
+    },
+    {
+      "id": "S22",
+      "candidate": false,
+      "values": {
+        "ticket": 18734,
+        "orders": 39
+      },
+      "profit": 120908
+    },
+    {
+      "id": "S23",
+      "candidate": false,
+      "values": {
+        "ticket": 18314,
+        "orders": 52
+      },
+      "profit": 307868
+    },
+    {
+      "id": "S24",
+      "candidate": false,
+      "values": {
+        "ticket": 16283,
+        "orders": 45
+      },
+      "profit": 179946
+    },
+    {
+      "id": "S25",
+      "candidate": false,
+      "values": {
+        "ticket": 16119,
+        "orders": 67
+      },
+      "profit": 229385
+    },
+    {
+      "id": "S26",
+      "candidate": false,
+      "values": {
+        "ticket": 19123,
+        "orders": 34
+      },
+      "profit": 125039
+    },
+    {
+      "id": "S27",
+      "candidate": false,
+      "values": {
+        "ticket": 15512,
+        "orders": 63
+      },
+      "profit": 246623
+    }
+  ]
+}
